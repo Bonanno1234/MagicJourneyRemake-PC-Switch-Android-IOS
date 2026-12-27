@@ -11,7 +11,7 @@ Complete multi-platform remake, localization, and source repository for **Magic 
 | **Android** | **English & Vietnamese v1.9.1** | `android/` → `MagicJourney_EN.apk`, `TienDaoDienNghia_VI.apk` | Native Android NDK + Kotlin + AudioTrack 44.1kHz + multi-touch cabinet UI (auto-built via GitHub Actions) |
 | **iPhone / iPad (iOS)** | **English & Vietnamese v1.9.1** | `ios/` → `MagicJourney_EN.ipa`, `TienDaoDienNghia_VI.ipa` | Native Swift + ObjC++ + AVAudioEngine 44.1kHz + multi-touch cabinet UI (auto-built via GitHub Actions) |
 
-![Arcade Cabinet Bezel Preview](docs/preview_arcade_bezel_en.png)
+<img width="1280" height="720" alt="2026122709565400" src="https://github.com/user-attachments/assets/01875751-48c5-4eb5-ad42-5758d9ecc4af" />
 
 ---
 
