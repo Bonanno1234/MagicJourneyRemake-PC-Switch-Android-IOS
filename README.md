@@ -1,7 +1,7 @@
 # Magic Journey — Tiên Đào Diễn Nghĩa (仙桃演義) Remake (PC, Switch, Android & iOS)
 
 **Remastered by Bonano** • [Tiếng Việt (Vietnamese Guide)](README_VI.md)
-
+<img width="1280" height="720" alt="2026122709565400" src="https://github.com/user-attachments/assets/01875751-48c5-4eb5-ad42-5758d9ecc4af" />
 Complete multi-platform remake, localization, and source repository for **Magic Journey** (*仙桃演義 / Tiên Đào Diễn Nghĩa*, I.A.M. BIG 2), cleanly separated into pure **English** and pure **Vietnamese** editions across **4 platforms**:
 
 | Platform | Edition | Location / Output | Details |
@@ -11,7 +11,7 @@ Complete multi-platform remake, localization, and source repository for **Magic 
 | **Android** | **English & Vietnamese v1.9.1** | `android/` → `MagicJourney_EN.apk`, `TienDaoDienNghia_VI.apk` | Native Android NDK + Kotlin + AudioTrack 44.1kHz + multi-touch cabinet UI (auto-built via GitHub Actions) |
 | **iPhone / iPad (iOS)** | **English & Vietnamese v1.9.1** | `ios/` → `MagicJourney_EN.ipa`, `TienDaoDienNghia_VI.ipa` | Native Swift + ObjC++ + AVAudioEngine 44.1kHz + multi-touch cabinet UI (auto-built via GitHub Actions) |
 
-<img width="1280" height="720" alt="2026122709565400" src="https://github.com/user-attachments/assets/01875751-48c5-4eb5-ad42-5758d9ecc4af" />
+<img width="1280" height="720" alt="2026122709563600" src="https://github.com/user-attachments/assets/8cd5c721-4143-42bc-b5ed-b2718e577df6" />
 
 ---
 
