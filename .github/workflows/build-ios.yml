@@ -1,0 +1,69 @@
+name: Build iOS IPAs (VI & EN)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode Project
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Build Vietnamese IPA (TienDaoDienNghia_VI.ipa)
+        working-directory: ios
+        run: |
+          xcodebuild -project MagicJourneyIOS.xcodeproj \
+            -scheme TienDaoDienNghia_VI \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build_vi \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+          mkdir -p dist_ios/vi/Payload
+          cp -R build_vi/Build/Products/Release-iphoneos/TienDaoDienNghia.app dist_ios/vi/Payload/
+          (cd dist_ios/vi && zip -qr ../TienDaoDienNghia_VI.ipa Payload)
+
+      - name: Build English IPA (MagicJourney_EN.ipa)
+        working-directory: ios
+        run: |
+          xcodebuild -project MagicJourneyIOS.xcodeproj \
+            -scheme MagicJourney_EN \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build_en \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+          mkdir -p dist_ios/en/Payload
+          cp -R build_en/Build/Products/Release-iphoneos/MagicJourney.app dist_ios/en/Payload/
+          (cd dist_ios/en && zip -qr ../MagicJourney_EN.ipa Payload)
+
+      - name: Verify IPA outputs
+        run: ls -lh ios/dist_ios/*.ipa
+
+      - name: Upload TienDaoDienNghia_VI.ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: iOS-TienDaoDienNghia_VI-IPA
+          path: ios/dist_ios/TienDaoDienNghia_VI.ipa
+
+      - name: Upload MagicJourney_EN.ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: iOS-MagicJourney_EN-IPA
+          path: ios/dist_ios/MagicJourney_EN.ipa
