@@ -1,0 +1,27 @@
+TIÊN ĐÀO DIỄN NGHĨA — BẢN NINTENDO SWITCH v1.9.1
+Bản làm lại bởi Bonano
+
+1. CÁCH CÀI ĐẶT LÊN THẺ NHỚ SD:
+- Bản Tiếng Việt: Chép file TienDaoDienNghia_VI.nro vào:
+    sdmc:/switch/TienDaoDienNghia/TienDaoDienNghia_VI.nro
+  (Dữ liệu máy tự lưu tại sdmc:/switch/TienDaoDienNghia/PEACH.DAT)
+
+- Bản Tiếng Anh: Chép file MagicJourney_EN.nro vào:
+    sdmc:/switch/MagicJourney/MagicJourney_EN.nro
+  (Dữ liệu máy tự lưu tại sdmc:/switch/MagicJourney/PEACH.DAT)
+
+Mở Homebrew Menu trên Switch và chạy game.
+
+2. PHÍM ĐIỀU KHIỂN:
+- Cảm ứng: Chạm trực tiếp mọi cửa cược (A-R), 4 nút dưới và 6 nút bên cạnh
+- D-Pad / Analog trái: Chọn cửa cược
+- A: Đặt cược (giữ để đặt nhanh)
+- B: Hủy cược
+- X hoặc +: Bắt đầu / Dừng quay
+- L / R: Trái / Phải
+- ZL: Thả xu
+- ZR: Nạp điểm (Key In)
+- Y: Cài đặt / Menu TEST
+- R3 (nhấn Analog phải): Xả điểm (Key Out)
+- L3 (nhấn Analog trái): Tắt / Mở âm thanh
+- L + R + Plus + Minus: Thoát về Homebrew Menu

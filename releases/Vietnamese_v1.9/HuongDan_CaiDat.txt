@@ -1,0 +1,27 @@
+TIÊN ĐÀO DIỄN NGHĨA (仙桃演義 / MAGIC JOURNEY) — Bản Việt Hóa v1.9
+Bản làm lại bởi Bonano
+=================================================================
+
+HƯỚNG DẪN CHẠY GAME:
+1. Giải nén toàn bộ 4 tệp vào cùng một thư mục.
+2. Chạy trực tiếp PEACH.EXE (toàn màn hình DirectDraw 7 gốc, chuột mượt chuẩn không trễ/trôi).
+
+ĐIỂM MỚI Ở v1.9:
+- Sửa triệt để lỗi âm thanh thi thoảng bị xẹt xẹt trên Windows 10/11: mở rộng bộ đệm vòng DirectSound gấp 4 lần (80ms -> 320ms, 32 khe) và thay cơ chế nhảy con trỏ định kỳ mỗi 10,24 giây bằng theo dõi con trỏ liên tục chống đứt sóng.
+
+TÍNH NĂNG ĐẦY ĐỦ:
+- Vỏ máy Arcade 640x480 ("TIÊN ĐÀO DIỄN NGHĨA — Bản làm lại bởi Bonano").
+- 100% tiếng Việt: 4 nút dưới (bình thường & khi nhấn), bảng chữ LED trước/trong/sau khi quay, tiêu đề lịch sử 8 ván.
+- Sửa lỗi Alt+Tab hoàn toàn trên DirectDraw 7 gốc (không tự thoát, bật lại không đen màn hình).
+- Vô hiệu hóa phím F2 cũ (Boss Key).
+- Đầy đủ phím tắt trực tiếp qua DirectInput:
+  * Chuột trái    : Đặt cược 16 cửa (A–R) & bấm 4 nút dưới
+  * F1            : Mở/thoát menu Cài đặt (TEST)
+  * Phím 9 / Num9 : Thả xu (COIN)
+  * F8 + F9       : Nạp điểm (Key In)
+  * F8 + F12      : Rút điểm (Key Out)
+  * Enter / Space : Bắt đầu / Dừng quay
+  * Mũi tên ← / → : Nút Trái / Phải
+  * Backspace     : Hủy cược
+  * Alt + Tab     : Chuyển cửa sổ (bật lại tự khôi phục hình ảnh)
+  * ESC           : Thoát game
